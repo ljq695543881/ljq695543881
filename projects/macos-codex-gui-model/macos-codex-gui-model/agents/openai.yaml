@@ -1,0 +1,6 @@
+interface:
+  display_name: "macOS Codex GUI 模型兼容"
+  short_description: "诊断旧 Mac 的 Codex GUI，并安全验证新版 CLI 后端"
+  default_prompt: "Use $macos-codex-gui-model to inspect this Mac and safely verify whether the existing Codex GUI can use an account-supported newer model."
+policy:
+  allow_implicit_invocation: true
